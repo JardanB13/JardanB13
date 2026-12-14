@@ -3,7 +3,7 @@
 Trabalho com **análise de dados e automação** na área de logística e estoque.
 Transformo planilhas exportadas de sistemas internos em **pipelines de tratamento** e **dashboards interativos** que a equipe usa no dia a dia.
 
-**Ferramentas:** Python · pandas · Streamlit · Plotly · JavaScript · Vue 3 · MapLibre · HTML/CSS · Excel · Git
+**Ferramentas:** Python · pandas · Streamlit · Plotly · JavaScript · Vue 3 · MapLibre · HTML/CSS · Excel · Git · Power BI · SAP PM · SAP SD 
 
 ---
 
